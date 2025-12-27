@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Ajudante de Visto DS-160",
+  "version": "1.0",
+  "description": "Ajuda a preencher o formulário CEAC.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://ceac.state.gov/*"],
+      "js": ["inputs.js", "content.js"]
+    }
+  ]
+}
